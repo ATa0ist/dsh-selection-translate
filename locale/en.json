@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Selection translation",
+    "description": "Select text in a conversation to translate it: assistant answers, thinking content, and user messages use DSH's floating selection bar (Translate appears beside Quote text); other conversation text such as tool calls, commands, code blocks, system prompts, and approval cards (including tool headers, file links, and collapsed thinking summaries rendered as buttons or disclosure rows) gets this plugin's own floating Translate button beside the selection. Inputs/editors, menus, dialogs, hidden or screen-reader-only text, and text inside iframes or canvases are not handled. Use the target-language menu in the result card to switch languages, and Copy to copy the translation. The Host sends the selected text directly to the configured Bing or Google anonymous endpoint, with no API key. These unofficial browser endpoints may be rate-limited or unavailable on some networks. Original conversation text and model context are unchanged. Turning the plugin off removes the Translate action, floating button, and result card.",
+    "detail": "docs/DETAIL.md"
+  }
+}

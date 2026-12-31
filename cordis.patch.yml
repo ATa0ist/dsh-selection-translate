@@ -1,0 +1,7 @@
+- insert:
+    - id: selection-translate
+      name: '@local/dsh-selection-translate'
+      config:
+        provider: bing
+        targetLanguage: auto
+        sourceLanguage: auto
